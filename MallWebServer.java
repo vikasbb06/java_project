@@ -611,17 +611,23 @@ public class MallWebServer {
     }
 
     // Start Web Server
-    public static void main(String[] args) throws IOException {
+    // Start Web Server
+public static void main(String[] args) throws IOException 
+{
 
-        HttpServer server = HttpServer.create(
-            new InetSocketAddress("localhost", 8080), 0
-        );
+    int port = Integer.parseInt(
+        System.getenv().getOrDefault("PORT", "8080")
+    );
 
-        server.createContext("/", MallWebServer::handle);
+    HttpServer server = HttpServer.create(
+        new InetSocketAddress("0.0.0.0", port), 0
+    );
 
-        server.start();
+    server.createContext("/", MallWebServer::handle);
 
-        System.out.println("Mall Billing Web Application Started!");
-        System.out.println("Open: http://localhost:8080");
-    }
+    server.start();
+
+    System.out.println("Mall Billing Web Application Started!");
+    System.out.println("Server running on port: " + port);
+}
 }

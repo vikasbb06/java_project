@@ -131,15 +131,5 @@ There are several things I would like to improve as I continue working on this p
 - Improve the user interface.
 - Add sales reports and inventory analytics.
 
-👨‍💻 Developer
-
-**Vikas B Bhat**
-
-B.E. Computer Science and Engineering
-
-- GitHub: https://github.com/vikasbb06
-- LinkedIn: https://www.linkedin.com/in/vikas-b-bhat-69a962417/
-
----
 
 This project is part of my learning journey in Java, Object-Oriented Programming, and backend development. I plan to keep improving it as I learn new technologies.
